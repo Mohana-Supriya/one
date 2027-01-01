@@ -4,14 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
 <title>NexusShop — Discover your next favourite</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{--ink:#171a20;--muted:#777d87;--paper:#f7f6f2;--line:#e9e7e1;--brand:#d65b43;--brand2:#b84430;--shadow:0 14px 44px #191e2312;--max:1220px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{cursor:pointer}img{display:block;max-width:100%}.container{width:min(var(--max),calc(100% - 48px));margin:auto}
 .announcement{background:linear-gradient(110deg,#211b1a,#3b201e 52%,#211b1a);color:white;text-align:center;padding:17px 14px 15px;display:flex;flex-direction:column;align-items:center;gap:3px;letter-spacing:.04em}.offer-kicker{font-size:9px;font-weight:800;letter-spacing:.2em;color:#f6c7a1}.offer-headline{font:800 clamp(29px,5vw,48px)/1.05 Manrope,sans-serif;letter-spacing:-1.8px;color:#fff}.offer-headline span{color:#ffd17d;text-shadow:0 2px 18px #ffb44c45}.offer-cta{display:inline-flex;align-items:center;gap:8px;margin-top:5px;padding:8px 16px;border-radius:22px;background:#f0785f;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em}.offer-cta:hover{background:#dc6049}.offer-fineprint{font-size:9px;color:#ffffffb8;letter-spacing:.02em}
 header{position:sticky;top:0;z-index:20;background:#f7f6f2e8;backdrop-filter:blur(18px);border-bottom:1px solid #171a2010}.header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font:800 23px Manrope,sans-serif;letter-spacing:-1px;white-space:nowrap}.brand i{background:var(--brand);color:white;border-radius:12px;width:34px;height:34px;display:grid;place-items:center;font-size:15px}.brand em{font-style:normal;color:var(--brand)}nav{display:flex;gap:27px;font-size:12px;font-weight:700;color:#69717a}nav a:hover{color:var(--brand)}.tools{display:flex;align-items:center;gap:9px}.search{height:41px;width:210px;background:white;border:1px solid var(--line);border-radius:25px;display:flex;align-items:center;padding:0 14px;gap:8px;color:#9298a0}.search input{width:100%;border:0;outline:0;background:transparent;font-size:11px}.search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px #c6533e18}.icon-btn{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;background:white;display:grid;place-items:center;position:relative}.icon-btn:hover{background:var(--ink);color:white}.count{position:absolute;right:-3px;top:-4px;min-width:18px;height:18px;border-radius:20px;background:var(--brand);color:white;font-size:10px;font-weight:800;display:grid;place-items:center;padding:0 4px}.menu{display:none}
-.hero{padding:32px 0 16px}.hero-panel{min-height:500px;border-radius:28px;overflow:hidden;position:relative;background:#202b2a;display:flex;align-items:center}.hero-panel:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e1919e8 0%,#0e1919b8 45%,#0e191910 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}.hero-copy{position:relative;color:white;padding:65px 7%;max-width:650px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#f3c77d}.hero h1{font:800 clamp(42px,6vw,70px)/1.04 Manrope,sans-serif;letter-spacing:-3px;margin:20px 0 16px}.hero h1 span{color:#efb86a}.hero p{max-width:420px;color:#ffffffc7;font-size:14px;line-height:1.85;margin:0 0 25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:28px;padding:13px 21px;font-size:11px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--brand);color:white}.primary:hover{background:var(--brand2)}.hero-note{font-size:10px;color:#ffffffb5;margin-top:35px}.hero-note strong{color:white}
+.hero{padding:32px 0 16px}.hero-panel{min-height:500px;border-radius:28px;overflow:hidden;position:relative;background:#202b2a;display:flex;align-items:center}.hero-panel:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e1919e8 0%,#0e1919b8 45%,#0e191910 100%),url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1800&q=88") center/cover}.hero-copy{position:relative;color:white;padding:65px 7%;max-width:650px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#f3c77d}.hero h1{font:800 clamp(42px,6vw,70px)/1.04 Manrope,sans-serif;letter-spacing:-3px;margin:20px 0 16px}.hero h1 span{color:#efb86a}.hero p{max-width:420px;color:#ffffffc7;font-size:14px;line-height:1.85;margin:0 0 25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:28px;padding:13px 21px;font-size:11px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--brand);color:white}.primary:hover{background:var(--brand2)}.hero-note{font-size:10px;color:#ffffffb5;margin-top:35px}.hero-note strong{color:white}
 .benefits{display:grid;grid-template-columns:repeat(4,1fr);padding:17px 0 25px}.benefit{display:flex;align-items:center;gap:11px;padding:12px 15px;border-right:1px solid var(--line)}.benefit:last-child{border:0}.benefit i{width:39px;height:39px;display:grid;place-items:center;border-radius:14px;background:white;color:var(--brand)}.benefit strong{font-size:11px;display:block}.benefit small{font-size:9px;color:var(--muted)}
 .section{padding:43px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:23px}.kicker{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--brand);font-weight:800}.section h2{font:800 clamp(25px,3vw,34px)/1.2 Manrope,sans-serif;letter-spacing:-1.2px;margin:7px 0 0}.sub{font-size:11px;color:var(--muted);margin:7px 0 0}.link{font-size:11px;font-weight:800;color:var(--brand);white-space:nowrap}
 .categories{display:grid;grid-template-columns:repeat(6,1fr);gap:13px}.category{border:1px solid var(--line);background:white;border-radius:17px;padding:19px 10px;text-align:center;transition:.22s}.category:hover{transform:translateY(-4px);border-color:#e6a18f;box-shadow:var(--shadow)}.category i{width:52px;height:52px;margin:0 auto 10px;border-radius:17px;background:#f8eee9;color:var(--brand);display:grid;place-items:center;font-size:19px}.category strong{font-size:11px;display:block}.category small{font-size:9px;color:var(--muted)}
@@ -23,7 +23,7 @@ header{position:sticky;top:0;z-index:20;background:#f7f6f2e8;backdrop-filter:blu
 .newsletter{background:var(--ink);color:white;border-radius:22px;padding:39px 5%;display:flex;align-items:center;justify-content:space-between;gap:25px}.newsletter h2{font:800 26px Manrope;margin:0 0 6px}.newsletter p{font-size:10px;color:#aeb3b7;margin:0}.newsletter form{display:flex;gap:8px;width:min(420px,100%)}.newsletter input{min-width:0;flex:1;border:1px solid #41464d;border-radius:25px;background:#292e35;padding:12px 15px;color:white;font-size:10px;outline:0}.message{font-size:10px;color:#9fe0bd;margin-top:7px;min-height:14px}
 footer{padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;padding-bottom:30px}.footer-about p{font-size:10px;color:var(--muted);max-width:270px;line-height:1.8}.footer-col b{font-size:10px}.footer-col a{display:block;font-size:10px;color:var(--muted);margin:9px 0}.footer-col a:hover{color:var(--brand)}.footer-bottom{border-top:1px solid var(--line);padding-top:15px;display:flex;justify-content:space-between;color:#92979d;font-size:9px}.toast{position:fixed;right:20px;bottom:20px;z-index:40;background:var(--ink);color:white;border-radius:12px;padding:13px 16px;font-size:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:none}.mobile-nav{display:none}
 @media(max-width:1000px){nav{gap:15px}.search{width:170px}.products{grid-template-columns:repeat(3,1fr)}.categories{grid-template-columns:repeat(3,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}.benefit:nth-child(2){border:0}.footer-grid{grid-template-columns:2fr 1fr 1fr}}
-@media(max-width:720px){.container{width:calc(100% - 32px)}.header{height:65px}.header nav{display:none}.menu{display:grid}.search{width:39px;height:39px;padding:0;justify-content:center}.search input{display:none}.tools{gap:6px}.icon-btn{width:38px;height:38px}.hero{padding-top:17px}.hero-panel{min-height:440px;border-radius:21px}.hero-panel:before{background:linear-gradient(90deg,#0e1919e8,#0e19196b),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") center/cover}.hero-copy{padding:40px 25px}.hero h1{letter-spacing:-2px}.benefits{gap:4px;padding:10px 0 17px}.benefit{padding:9px 4px;gap:7px}.benefit i{width:33px;height:33px;font-size:11px}.benefit strong{font-size:9px}.benefit small{font-size:8px}.section{padding:32px 0}.categories{grid-template-columns:repeat(3,1fr);gap:8px}.category{padding:14px 5px}.category i{width:42px;height:42px;font-size:15px}.category strong{font-size:10px}.category small{font-size:8px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{height:clamp(145px,42vw,215px)}.info{padding:10px}.name{font-size:10px}.price{font-size:14px}.toolbar{align-items:flex-start;flex-direction:column}.editorial{grid-template-columns:1fr}.editorial-card{height:245px}.deal{grid-template-columns:1fr}.deal-photo{height:230px;order:-1}.deal-copy{padding:27px 23px}.reviews{grid-template-columns:1fr}.newsletter{display:block;padding:28px 21px}.newsletter form{margin-top:18px}.footer-grid{grid-template-columns:1fr 1fr;gap:22px}.footer-about{grid-column:1/-1}.footer-bottom{flex-direction:column}.mobile-nav{position:absolute;top:65px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:10px 20px;box-shadow:var(--shadow)}.mobile-nav.open{display:grid;gap:3px}.mobile-nav a{padding:10px;font-size:12px;font-weight:700;color:#555}}
+@media(max-width:720px){.container{width:calc(100% - 32px)}.header{height:65px}.header nav{display:none}.menu{display:grid}.search{width:39px;height:39px;padding:0;justify-content:center}.search input{display:none}.tools{gap:6px}.icon-btn{width:38px;height:38px}.hero{padding-top:17px}.hero-panel{min-height:440px;border-radius:21px}.hero-panel:before{background:linear-gradient(90deg,#0e1919e8,#0e19196b),url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85") center/cover}.hero-copy{padding:40px 25px}.hero h1{letter-spacing:-2px}.benefits{gap:4px;padding:10px 0 17px}.benefit{padding:9px 4px;gap:7px}.benefit i{width:33px;height:33px;font-size:11px}.benefit strong{font-size:9px}.benefit small{font-size:8px}.section{padding:32px 0}.categories{grid-template-columns:repeat(3,1fr);gap:8px}.category{padding:14px 5px}.category i{width:42px;height:42px;font-size:15px}.category strong{font-size:10px}.category small{font-size:8px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{height:clamp(145px,42vw,215px)}.info{padding:10px}.name{font-size:10px}.price{font-size:14px}.toolbar{align-items:flex-start;flex-direction:column}.editorial{grid-template-columns:1fr}.editorial-card{height:245px}.deal{grid-template-columns:1fr}.deal-photo{height:230px;order:-1}.deal-copy{padding:27px 23px}.reviews{grid-template-columns:1fr}.newsletter{display:block;padding:28px 21px}.newsletter form{margin-top:18px}.footer-grid{grid-template-columns:1fr 1fr;gap:22px}.footer-about{grid-column:1/-1}.footer-bottom{flex-direction:column}.mobile-nav{position:absolute;top:65px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:10px 20px;box-shadow:var(--shadow)}.mobile-nav.open{display:grid;gap:3px}.mobile-nav a{padding:10px;font-size:12px;font-weight:700;color:#555}}
 @media(max-width:390px){.brand{font-size:18px}.hero h1{font-size:39px}.categories{grid-template-columns:repeat(2,1fr)}.newsletter form{flex-direction:column}.newsletter form button{width:100%}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
 /* Accessible light/dark theme */
@@ -73,7 +73,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 nav a{transition:color .18s ease}
 .hero{padding-top:28px}
 .hero-panel{min-height:530px;box-shadow:0 22px 65px #17211f20}
-.hero-panel:before{background:linear-gradient(90deg,#101918ed 0%,#101918bd 48%,#10191818 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero-panel:before{background:linear-gradient(90deg,#101918ed 0%,#101918bd 48%,#10191818 100%),url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1800&q=88") center/cover}
 .hero h1{font-size:clamp(45px,6.4vw,76px);line-height:1.01}
 .hero p{font-size:15px}
 .btn{min-height:46px;padding:14px 23px}
@@ -102,6 +102,131 @@ footer{padding-top:48px}
  .icon-btn,.filter,.add,.category{transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease}
 }
 
+
+/* ===== NEXUSSHOP 2027 — full editorial redesign ===== */
+:root{
+ --ink:#202b25;--muted:#778078;--paper:#f4f1e9;--line:#e4dfd3;
+ --brand:#315b45;--brand2:#244735;--shadow:0 18px 48px #1d302018;
+ --max:1320px;
+}
+body{font-family:"Outfit","DM Sans",sans-serif;background:var(--paper);letter-spacing:.005em}
+h1,h2,h3,.brand,.offer-headline,.price,.deal-price{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.035em}
+.announcement{background:#20392c;padding:11px 14px 12px;gap:2px}
+.offer-kicker{color:#d9c6a0;font-size:9px;letter-spacing:.24em}
+.offer-headline{font-size:clamp(26px,4vw,39px);font-weight:700;letter-spacing:-.04em}
+.offer-headline span{color:#d8c39a;text-shadow:none}
+.offer-cta{background:#d6c29a;color:#23392c;border-radius:3px;padding:9px 19px;letter-spacing:.12em}
+.offer-cta:hover{background:#eee1c5;color:#20392c}
+.offer-fineprint{color:#d6dfd8;font-size:9px}
+header{background:#f4f1e9ed;border-bottom:1px solid #dcd6c8}
+.header{height:88px}
+.brand{font-size:27px;font-weight:700;letter-spacing:-.06em}
+.brand i{background:#315b45;border-radius:3px;width:38px;height:38px;box-shadow:none}
+.brand em{color:#9a7950}
+nav{gap:31px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+nav a:hover{color:#9a7950}
+.search{border-radius:3px;background:#faf8f2;border-color:#dcd6c8}
+.icon-btn{border-radius:3px;background:#faf8f2;border-color:#dcd6c8}
+.icon-btn:hover{background:#315b45;color:white}
+.hero{padding:25px 0 10px}
+.hero-panel{min-height:570px;border-radius:4px;background:#20392c;box-shadow:none}
+.hero-panel:before{background:linear-gradient(90deg,#17291feF 0%,#17291fc9 43%,#17291f08 100%),url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1900&q=90") center 38%/cover}
+.hero-copy{padding:72px 8%;max-width:700px}
+.eyebrow{color:#ddc99f;letter-spacing:.23em;font-size:10px}
+.hero h1{font-size:clamp(54px,7vw,88px);font-weight:600;line-height:.98;letter-spacing:-.055em;margin:22px 0}
+.hero h1 span{color:#d8c39a}
+.hero p{font-size:15px;line-height:1.9;color:#e2e6df;max-width:430px}
+.btn{border-radius:3px;text-transform:uppercase;letter-spacing:.12em;font-size:10px;min-height:48px}
+.primary{background:#d6c29a;color:#23392c}
+.primary:hover{background:#eee1c5;color:#20392c}
+.hero-note{letter-spacing:.04em}
+.benefits{padding:23px 0 35px}
+.benefit{border-color:#ddd7ca;padding:14px 17px}
+.benefit i{background:#e7e3d8;color:#315b45;border-radius:3px;width:43px;height:43px}
+.benefit strong{font-size:12px;letter-spacing:.02em}
+.benefit small{font-size:10px}
+.section{padding:58px 0}
+.kicker{color:#9a7950;letter-spacing:.22em;font-size:9px}
+.section h2{font-size:clamp(30px,3.4vw,43px);font-weight:600;letter-spacing:-.045em}
+.sub{font-size:12px;color:#7b8279}
+.link{color:#315b45;text-transform:uppercase;letter-spacing:.1em;font-size:10px}
+.categories{gap:12px}
+.category{border:1px solid #e3ddcf;border-radius:3px;background:#faf8f2;padding:25px 12px;transition:.25s}
+.category:hover{transform:translateY(-4px);border-color:#9a7950;box-shadow:0 14px 28px #263b2c12}
+.category i{background:#e9e4d8;color:#315b45;border-radius:50%;width:58px;height:58px;font-size:19px}
+.category strong{font-size:12px;letter-spacing:.03em}
+.category small{font-size:10px}
+.toolbar{margin:27px 0 20px}
+.filter{border-radius:2px;background:transparent;border-color:#d9d3c6;color:#657066;padding:10px 16px;text-transform:uppercase;letter-spacing:.08em;font-size:9px}
+.filter.active,.filter:hover{background:#315b45;border-color:#315b45;color:white}
+.sort{border-radius:2px;background:#faf8f2;border-color:#d9d3c6}
+.products{gap:18px}
+.product{border-radius:3px;border:1px solid #e5dfd3;background:#faf8f2;box-shadow:none}
+.product:hover{transform:translateY(-5px);border-color:#c5b493;box-shadow:0 18px 34px #263b2c16}
+.photo{height:285px;background:#e9e5dc}
+.photo img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.product:hover .photo img{transform:scale(1.045)}
+.tag{border-radius:2px;background:#f4f1e9;color:#315b45;padding:7px 10px;font-size:8px;letter-spacing:.12em}
+.tag.sale{background:#9a7950;color:white}
+.wish{border-radius:2px;background:#f4f1e9;color:#315b45}
+.info{padding:17px}
+.cat{color:#9a7950;letter-spacing:.17em}
+.name{font-family:"Outfit",sans-serif;font-size:13px;font-weight:600;min-height:38px}
+.rating{color:#a4834e}
+.price{font-size:21px;color:#315b45}
+.old{font-size:11px}
+.add{background:transparent;border:1px solid #315b45;color:#315b45;border-radius:2px;padding:13px;text-transform:uppercase;letter-spacing:.12em;font-size:9px}
+.add:hover{background:#315b45;color:white;border-color:#315b45}
+.editorial{gap:18px}
+.editorial-card{height:370px;border-radius:3px}
+.editorial-card:after{background:linear-gradient(0deg,#13271fe8,transparent 72%)}
+.editorial-copy{left:30px;bottom:28px}
+.editorial-copy small{color:#ddc99f;letter-spacing:.2em}
+.editorial-copy h3{font-size:35px;font-weight:600}
+.editorial-copy span{letter-spacing:.1em;text-transform:uppercase}
+.deal{border-radius:3px;background:#e5e7dc;min-height:390px}
+.deal-copy{padding:48px 9%}
+.deal-copy h2{font-size:clamp(34px,4vw,49px);font-weight:600}
+.deal-copy p{font-size:12px;line-height:1.8;color:#667168}
+.deal-price{font-size:29px;color:#315b45}
+.time{border-radius:2px;background:#f7f5ee}
+.time b{font-family:"Playfair Display",serif;font-size:20px;color:#315b45}
+.deal-photo img{filter:saturate(.82)}
+.review{border-radius:3px;background:#faf8f2;border-color:#e3ddcf;padding:27px}
+.stars{color:#a4834e}
+.review blockquote{font-size:12px;line-height:1.9;color:#606a62}
+.person{font-size:11px}
+.newsletter{background:#20392c;border-radius:3px;padding:48px 6%}
+.newsletter h2{font-size:36px;font-weight:600}
+.newsletter .kicker{color:#d6c29a}
+.newsletter p{font-size:11px;color:#d1d9d1}
+.newsletter input{border-radius:2px;background:#294635;border-color:#56705e}
+.newsletter .primary{background:#d6c29a;color:#23392c}
+footer{padding:55px 0 24px}
+.footer-col b{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:#315b45}
+.footer-col a{font-size:11px}
+.footer-bottom{font-size:10px}
+.toast{border-radius:3px;background:#20392c}
+@media(max-width:1000px){.photo{height:245px}}
+@media(max-width:720px){
+ .header{height:70px}
+ .brand{font-size:23px}
+ .hero-panel{min-height:490px;border-radius:3px}
+ .hero-panel:before{background:linear-gradient(90deg,#17291feF 0%,#17291fa8 65%,#17291f30 100%),url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=88") center/cover}
+ .hero-copy{padding:43px 25px}
+ .hero h1{font-size:clamp(49px,12vw,67px)}
+ .benefit{border-right:0}
+ .section{padding:39px 0}
+ .photo{height:clamp(175px,48vw,235px)}
+ .editorial-card{height:285px}
+ .editorial-copy h3{font-size:29px}
+ .deal-copy{padding:31px 24px}
+ .newsletter{padding:31px 23px}
+ .mobile-nav{background:#faf8f2;border-color:#e3ddcf}
+ .mobile-nav a{color:#315b45;text-transform:uppercase;letter-spacing:.08em}
+}
+@media(prefers-reduced-motion:reduce){.product,.category,.photo img{transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -117,8 +242,8 @@ footer{padding-top:48px}
 <div class="container benefits"><div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free delivery</strong><small>On orders over $50</small></div></div><div class="benefit"><i class="fa-solid fa-arrow-rotate-left"></i><div><strong>Easy returns</strong><small>30-day return window</small></div></div><div class="benefit"><i class="fa-solid fa-shield-heart"></i><div><strong>Secure checkout</strong><small>Your details are safe with us</small></div></div><div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Here to help</strong><small>Friendly customer care</small></div></div></div>
 <section class="section" id="categories"><div class="container"><div class="section-head"><div><span class="kicker">A WORLD OF GOOD FINDS</span><h2>Shop by category</h2><p class="sub">A little inspiration for whatever you're into.</p></div><a class="link" href="#products">Explore all →</a></div><div class="categories" id="categoryGrid"></div></div></section>
 <section class="section" id="products"><div class="container"><div class="section-head"><div><span class="kicker">PICKED FOR YOU</span><h2>The latest & greatest</h2><p class="sub">Good design, great quality, and pieces you'll reach for again.</p></div><a class="link" href="#products" id="clearFilters">See everything →</a></div><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All finds</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Tech">Tech</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Home">Home</button></div><select class="sort" id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="products" id="productGrid" aria-live="polite"></div></div></section>
-<section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Make room for good things.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
-<section class="section" id="deals"><div class="container"><div class="deal"><div class="deal-copy"><span class="kicker">THE CAN'T-MISS MOMENT</span><h2>A little tech.<br>A lot of magic.</h2><p>Powerful performance meets beautifully simple design. Make this week's standout find yours.</p><div class="deal-price">$999 <del>$1,199</del></div><div class="timer"><div class="time"><b id="hours">23</b><small>Hours</small></div><div class="time"><b id="minutes">59</b><small>Mins</small></div><div class="time"><b id="seconds">59</b><small>Secs</small></div></div><button class="btn primary" id="dealButton">Add the deal to bag →</button></div><div class="deal-photo"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1100&q=85" alt="Premium laptop on a desk" loading="lazy"></div></div></div></section>
+<section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Make room for good things.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
+<section class="section" id="deals"><div class="container"><div class="deal"><div class="deal-copy"><span class="kicker">THE CAN'T-MISS MOMENT</span><h2>A little tech.<br>A lot of magic.</h2><p>Powerful performance meets beautifully simple design. Make this week's standout find yours.</p><div class="deal-price">$999 <del>$1,199</del></div><div class="timer"><div class="time"><b id="hours">23</b><small>Hours</small></div><div class="time"><b id="minutes">59</b><small>Mins</small></div><div class="time"><b id="seconds">59</b><small>Secs</small></div></div><button class="btn primary" id="dealButton">Add the deal to bag →</button></div><div class="deal-photo"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1100&q=85" alt="Premium laptop on a desk" loading="lazy"></div></div></div></section>
 <section class="section" id="reviews"><div class="container"><div class="section-head"><div><span class="kicker">KIND WORDS</span><h2>Good things get shared.</h2><p class="sub">A few notes from the NexusShop community.</p></div></div><div class="reviews"><article class="review"><div class="stars">★★★★★</div><blockquote>“Beautifully curated products and a really smooth shopping experience. My new favourite place to browse.”</blockquote><div class="person">Olivia Bennett<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“The quality exceeded my expectations. Everything arrived quickly and felt thoughtfully packaged.”</blockquote><div class="person">James Wilson<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“Easy to find what I needed, lovely design, and genuinely helpful service. I'll definitely be back.”</blockquote><div class="person">Sophia Carter<small>Verified customer</small></div></article></div></div></section>
 <section class="section"><div class="container"><div class="newsletter"><div><span class="kicker">A GOOD EMAIL, OCCASIONALLY</span><h2>Stay in the know.</h2><p>Fresh finds, thoughtful ideas and 10% off your first order.</p></div><div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn primary" type="submit">Count me in →</button></form><div class="message" id="newsletterMessage" role="status"></div></div></div></div></section>
 </main>
@@ -126,14 +251,14 @@ footer{padding-top:48px}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 const products=[
-{id:1,name:"The Everyday Leather Tote",category:"Fashion",price:89,old:119,rating:4.9,reviews:128,tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85"},
+{id:1,name:"The Everyday Leather Tote",category:"Fashion",price:89,old:119,rating:4.9,reviews:128,tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85"},
 {id:2,name:"Studio Wireless Headphones",category:"Tech",price:149,old:189,rating:4.8,reviews:96,tag:"POPULAR",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"},
-{id:3,name:"Minimal Ceramic Table Set",category:"Home",price:54,old:69,rating:4.7,reviews:74,tag:"NEW",image:"https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=85"},
-{id:4,name:"Classic Everyday Sneakers",category:"Fashion",price:78,old:99,rating:4.9,reviews:211,tag:"",image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85"},
+{id:3,name:"Minimal Ceramic Table Set",category:"Home",price:54,old:69,rating:4.7,reviews:74,tag:"NEW",image:"https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=700&q=85"},
+{id:4,name:"Classic Everyday Sneakers",category:"Fashion",price:78,old:99,rating:4.9,reviews:211,tag:"",image:"https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=85"},
 {id:5,name:"Sculpted Desk Lamp",category:"Home",price:64,old:82,rating:4.6,reviews:58,tag:"SALE",image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85"},
-{id:6,name:"Modern Timepiece",category:"Accessories",price:125,old:159,rating:4.8,reviews:87,tag:"LIMITED",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85"},
+{id:6,name:"Modern Timepiece",category:"Accessories",price:125,old:159,rating:4.8,reviews:87,tag:"LIMITED",image:"https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=85"},
 {id:7,name:"Compact Instant Camera",category:"Tech",price:99,old:129,rating:4.7,reviews:103,tag:"TRENDING",image:"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=85"},
-{id:8,name:"Soft Knit Weekend Throw",category:"Home",price:48,old:65,rating:4.9,reviews:142,tag:"",image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=85"}];
+{id:8,name:"Soft Knit Weekend Throw",category:"Home",price:48,old:65,rating:4.9,reviews:142,tag:"",image:"https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=85"}];
 const categories=[["Fashion","fa-shirt","Style essentials"],["Tech","fa-headphones","Smart everyday"],["Accessories","fa-gem","Finishing touches"],["Home","fa-house","Make it yours"],["Beauty","fa-spa","Feel-good finds"],["Gifts","fa-gift","Made to delight"]];
 let cart=0,filter="All",wishlist=new Set(),toastTimer;
 const grid=document.getElementById("productGrid"),search=document.getElementById("searchInput");
