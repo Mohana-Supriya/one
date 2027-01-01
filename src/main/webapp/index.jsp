@@ -60,6 +60,48 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* 2027 UI refinement: clearer hierarchy, richer surfaces and accessible interactions */
+:root{--brand:#c6533e;--brand2:#a94030;--paper:#f5f4ef;--line:#e6e3db;--max:1280px;--shadow:0 18px 52px #191e2315}
+::selection{background:#f2c2b4;color:#271b18}
+:focus-visible{outline:3px solid #e28b73;outline-offset:3px}
+.announcement{padding:12px 14px;gap:5px}
+.offer-headline{font-size:clamp(27px,4.5vw,43px)}
+.header{height:82px}
+.brand{font-size:24px}
+.brand i{box-shadow:0 7px 16px #c6533e35}
+nav a{transition:color .18s ease}
+.hero{padding-top:28px}
+.hero-panel{min-height:530px;box-shadow:0 22px 65px #17211f20}
+.hero-panel:before{background:linear-gradient(90deg,#101918ed 0%,#101918bd 48%,#10191818 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero h1{font-size:clamp(45px,6.4vw,76px);line-height:1.01}
+.hero p{font-size:15px}
+.btn{min-height:46px;padding:14px 23px}
+.section{padding:50px 0}
+.category{padding:22px 12px;border-radius:19px}
+.category i{width:56px;height:56px}
+.product{border-radius:20px}
+.photo{height:250px}
+.info{padding:15px}
+.name{font-size:13px;line-height:1.45;min-height:36px}
+.add{padding:12px;border-radius:11px}
+.editorial-card{border-radius:24px}
+.review{padding:24px;border-radius:19px}
+.newsletter{padding:44px 5%;border-radius:25px}
+footer{padding-top:48px}
+@media(max-width:720px){
+ .header{height:68px}
+ .hero{padding-top:18px}
+ .hero-panel{min-height:455px}
+ .hero-copy{padding:42px 26px}
+ .section{padding:36px 0}
+ .photo{height:clamp(155px,44vw,220px)}
+ .info{padding:11px}
+}
+@media(hover:hover){
+ .icon-btn,.filter,.add,.category{transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease}
+}
+
 </style>
 </head>
 <body>
@@ -72,7 +114,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 </div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#top">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#story">Our edit</a><a href="#reviews">Reviews</a></nav></header>
 <main id="top">
 <section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow">THE GOOD THINGS EDIT · 2026</span><h1>Find your<br>next <span>favourite.</span></h1><p>Thoughtful finds, everyday icons and little luxuries. Explore a collection made to make the everyday feel a little more special.</p><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><div class="hero-note">✦ &nbsp; Loved by <strong>12k+ happy shoppers</strong></div></div></div></div></section>
-<div class="container benefits"><div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free delivery</strong><small>On orders over $50</small></div></div><div class="benefit"><i class="fa-solid fa-arrow-rotate-left"></i><div><strong>Easy returns</strong><small>30-day return window</small></div></div><div class="benefit"><i class="fa-solid fa-shield-heart"></i><div><strong>Secure checkout</strong><small>thanks for trustingYour details will be safe with us</small></div></div><div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Here to help</strong><small>Friendly customer care</small></div></div></div>
+<div class="container benefits"><div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free delivery</strong><small>On orders over $50</small></div></div><div class="benefit"><i class="fa-solid fa-arrow-rotate-left"></i><div><strong>Easy returns</strong><small>30-day return window</small></div></div><div class="benefit"><i class="fa-solid fa-shield-heart"></i><div><strong>Secure checkout</strong><small>Your details are safe with us</small></div></div><div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Here to help</strong><small>Friendly customer care</small></div></div></div>
 <section class="section" id="categories"><div class="container"><div class="section-head"><div><span class="kicker">A WORLD OF GOOD FINDS</span><h2>Shop by category</h2><p class="sub">A little inspiration for whatever you're into.</p></div><a class="link" href="#products">Explore all →</a></div><div class="categories" id="categoryGrid"></div></div></section>
 <section class="section" id="products"><div class="container"><div class="section-head"><div><span class="kicker">PICKED FOR YOU</span><h2>The latest & greatest</h2><p class="sub">Good design, great quality, and pieces you'll reach for again.</p></div><a class="link" href="#products" id="clearFilters">See everything →</a></div><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All finds</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Tech">Tech</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Home">Home</button></div><select class="sort" id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="products" id="productGrid" aria-live="polite"></div></div></section>
 <section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Make room for good things.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
